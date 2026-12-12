@@ -1,0 +1,26 @@
+# Local credentials and configuration
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.conf
+.secrets/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local course data and indexes
+.token_usage.json
+qdrant_db/
+qdrant_chunks/
+module_03/data/sources/ext_gost32601.pdf
+
+# Local editor settings
+.vscode/
