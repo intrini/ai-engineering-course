@@ -24,3 +24,9 @@ module_03/data/sources/ext_gost32601.pdf
 
 # Local editor settings
 .vscode/
+
+# Local simulation logs and session packages
+module_06/runtime/
+module_07/runtime/
+outbox/
+*.gguf

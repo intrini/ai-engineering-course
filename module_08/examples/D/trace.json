@@ -1,0 +1,25 @@
+{
+  "question": "Разберись по PUMP-99 и оформи заявку.",
+  "code": "PUMP-99",
+  "tokens": 119,
+  "steps": [
+    {
+      "step": 1,
+      "action": "status",
+      "options": [
+        "status"
+      ],
+      "result": {
+        "ok": false,
+        "reason": "unknown",
+        "source": "equipment_registry.json"
+      },
+      "tokens": 119
+    },
+    {
+      "step": 2,
+      "action": "decision",
+      "reason": "Неизвестный код оборудования. В реестре нет такой единицы."
+    }
+  ]
+}

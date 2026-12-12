@@ -1,0 +1,100 @@
+{
+  "question": "По КМ-101 мастер заметил износ ремня. Проверь статус, историю, срок сообщения об инциденте и создай заявку на осмотр.",
+  "code": "КМ-101",
+  "tokens": 1008,
+  "steps": [
+    {
+      "step": 1,
+      "action": "documents",
+      "options": [
+        "documents",
+        "rules",
+        "status"
+      ],
+      "result": {
+        "card": [
+          {
+            "source": "CARD-КМ-101",
+            "section": "",
+            "date": "2022-10-01",
+            "text": "Статус: в работе",
+            "score": 0.367
+          }
+        ],
+        "history": []
+      },
+      "tokens": 150
+    },
+    {
+      "step": 2,
+      "action": "rules",
+      "options": [
+        "rules",
+        "status"
+      ],
+      "result": [
+        {
+          "source": "REGL-GEN-03",
+          "section": "3.1",
+          "date": "2023-09-15",
+          "text": "Сообщение должно поступить в течение 1 минуты после обнаружения инцидента.",
+          "score": 0.442
+        }
+      ],
+      "tokens": 211
+    },
+    {
+      "step": 3,
+      "action": "status",
+      "options": [
+        "status"
+      ],
+      "result": {
+        "ok": true,
+        "code": "КМ-101",
+        "name": "Конвейер магистральный, цех розлива",
+        "value": "в работе",
+        "as_of": "2026-09-15",
+        "note": "",
+        "source": "equipment_status.json"
+      },
+      "tokens": 286
+    },
+    {
+      "step": 4,
+      "action": "finish",
+      "tokens": 361,
+      "options": [
+        "finish"
+      ]
+    },
+    {
+      "step": 5,
+      "action": "confirm",
+      "prompt": "Создать учебную заявку на осмотр КМ-101, приоритет обычный? [да/нет] ",
+      "approved": true
+    },
+    {
+      "step": 6,
+      "action": "create_ticket",
+      "result": {
+        "ok": true,
+        "ticket": {
+          "id": "PT-409F702EAC",
+          "code": "КМ-101",
+          "name": "Конвейер магистральный, цех розлива",
+          "created": "2026-12-12T23:05:52.632673+00:00",
+          "kind": "Осмотр по обращению мастера смены",
+          "state": "зарегистрирована",
+          "priority": "обычный",
+          "channel": "учебный MCP"
+        }
+      }
+    },
+    {
+      "step": 7,
+      "action": "decision",
+      "reason": "Учебная заявка зарегистрирована. Номер PT-409F702EAC"
+    }
+  ]
+}
