@@ -1,0 +1,303 @@
+{
+  "_rows": [
+    {
+      "id": "q1",
+      "question": "В какой срок должны устраняться критичные неисправности насосного оборудования?",
+      "expected": [
+        "REGL-GEN-01"
+      ],
+      "must_contain": "до 1 рабочего дня",
+      "in_corpus": true,
+      "note": "раздел 5.1 регламента ТО насосов",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ полностью соответствует информации из предоставленного контекста."
+      },
+      "response": {
+        "answer": "Источник: REGL-GEN-01, 5.1 \n- Срок устранения критичных неисправностей — до 1 рабочего дня",
+        "sources": [
+          "REGL-GEN-01",
+          "EXT-FNP-461",
+          "EXT-GOST-32601"
+        ],
+        "best_score": 0.7799371475151161,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q2",
+      "question": "В каком журнале ведётся учёт текущего контроля насосов?",
+      "expected": [
+        "REGL-GEN-01"
+      ],
+      "must_contain": "РГЛ-ЖУТ-01",
+      "in_corpus": true,
+      "note": "раздел 6.1; номер журнала упоминается только в этом регламенте",
+      "markup": "generation_error",
+      "judgment": {
+        "answer_relevance": "low",
+        "context_relevance": "low",
+        "answer_faithfulness": "refusal_ok",
+        "overall_verdict": "refusal_ok",
+        "reason": "Ни один из предоставленных источников не содержит информации о журнале учёта текущего контроля насосов."
+      },
+      "response": {
+        "answer": "В базе нет данных по этому вопрос.",
+        "sources": [
+          "EXT-GOST-32601",
+          "EXT-GOST-32601",
+          "REGL-GEN-01"
+        ],
+        "best_score": 0.642732770454622,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q3",
+      "question": "Как часто проводится проверка знаний у персонала на работах повышенной опасности?",
+      "expected": [
+        "REGL-GEN-02"
+      ],
+      "must_contain": "не реже одного раза в год",
+      "in_corpus": true,
+      "note": "пункт 2.1.3; в шапке того же документа есть «раза в три года» — это про пересмотр регламента, не путать",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ полностью соответствует информации, указанной в контексте."
+      },
+      "response": {
+        "answer": "[1] Проверка знаний проводится не реже одного раза в год (пункт 2.1.3).",
+        "sources": [
+          "REGL-GEN-02",
+          "EXT-FNP-461",
+          "EXT-FNP-461"
+        ],
+        "best_score": 0.6650237205616542,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q4",
+      "question": "В какой срок нужно сообщить об инциденте на технологической установке?",
+      "expected": [
+        "REGL-GEN-03"
+      ],
+      "must_contain": "в течение 1 минуты",
+      "in_corpus": true,
+      "note": "раздел 3.1",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "medium",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ точно соответствует информации из предоставленного контекста, хотя контекст мог бы быть более релевантным."
+      },
+      "response": {
+        "answer": "Источник: REGL-GEN-03, 3.1 Сообщение об инциденте\nПроверяемый факт: \nСообщение должно поступить в течение 1 минуты после обнаружения инцидента.",
+        "sources": [
+          "EXT-FNP-461",
+          "REGL-GEN-03",
+          "EXT-FNP-461"
+        ],
+        "best_score": 0.6676434079156808,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q5",
+      "question": "За какое время комиссия должна оценить степень опасности инцидента?",
+      "expected": [
+        "REGL-GEN-03"
+      ],
+      "must_contain": "в течение первых 15 минут",
+      "in_corpus": true,
+      "note": "раздел 3.2",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ полностью соответствует информации из предоставленного контекста и точно отвечает на вопрос пользователя."
+      },
+      "response": {
+        "answer": "Источник: REGL-GEN-03, 3.2 Оценка степени опасности\ndoc_id: REGL-GEN-03\nстраница или раздел: 3.2 Оценка степени опасности\n\nКомиссия обязана провести оценку в течение первых 15 минут после поступления сигнала.",
+        "sources": [
+          "REGL-GEN-03",
+          "REGL-GEN-03",
+          "EXT-FNP-461"
+        ],
+        "best_score": 0.8048270053026241,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q6",
+      "question": "Какая производительность у магистрального конвейера КМ-101?",
+      "expected": [
+        "CARD-КМ-101"
+      ],
+      "must_contain": "800 тонн/ч",
+      "in_corpus": true,
+      "note": "карточка оборудования, поле «Характеристики»",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ полностью соответствует вопросу о производительности магистрального конвейера КМ-101 и точно взят из предоставленного контекста."
+      },
+      "response": {
+        "answer": "[1] Тип оборудования: Конвейер магистральный \nХарактеристики: Производительность: 800 тонн/ч",
+        "sources": [
+          "CARD-КМ-101",
+          "CARD-ВЕНТ-А1",
+          "CARD-ЧПУ-12"
+        ],
+        "best_score": 0.7362919814035129,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q7",
+      "question": "Что случилось с реле давления насоса НМ-205?",
+      "expected": [
+        "INC-2026-001"
+      ],
+      "must_contain": "плата реле",
+      "in_corpus": true,
+      "note": "насос отключился автоматически, заменили плату реле",
+      "markup": "generation_error",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ точно соответствует информации из предоставленного контекста и полностью отвечает на вопрос пользователя."
+      },
+      "response": {
+        "answer": "Источник: INC-2026-001, Инцидент INC-2026-001 — НМ-205\n\n# Запись журнала инцидентов INC-2026-001\n\nДата: 2026-09-15\n\nОборудование: НМ-205\n\nСерьёзность: средняя\n\nОписание: Неисправность реле давления насоса НМ-205, насос отключился автоматически.",
+        "sources": [
+          "INC-2026-001",
+          "CARD-НМ-205",
+          "EXT-REGL-TRUB"
+        ],
+        "best_score": 0.7521812090808797,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q8",
+      "question": "Какие типовые неисправности у гидравлического пресса П-7?",
+      "expected": [
+        "CARD-П-7"
+      ],
+      "must_contain": "Протечка маслосистемы",
+      "in_corpus": true,
+      "note": "поле «Типовые неисправности» карточки",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ полностью соответствует типу неисправностей, указанных в карточке оборудования."
+      },
+      "response": {
+        "answer": "Источник: CARD-П-7, Карточка оборудования П-7 — Пресс гидравлический, участок сборки\n\ndoc_id: CARD-П-7\nОписание: Типовые неисправности:\n- Протечка маслосистемы\n- Недостаточная герметичность уплотнений",
+        "sources": [
+          "INC-2026-005",
+          "CARD-П-7",
+          "INC-2026-002"
+        ],
+        "best_score": 0.7642321353562772,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q9",
+      "question": "Сколько минут варить спагетти аль денте?",
+      "expected": [],
+      "must_contain": "",
+      "in_corpus": false,
+      "note": "вопрос вне предметной области корпуса — кулинария. Технические «ловушки» вроде давления или зарплаты retriever всё равно цепляет по близким словам",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "low",
+        "context_relevance": "low",
+        "answer_faithfulness": "high",
+        "overall_verdict": "refusal_ok",
+        "reason": "Контекст не содержит информации о времени варки спагетти аль денте."
+      },
+      "response": {
+        "answer": "В базе нет данных по этому вопросу.",
+        "sources": [],
+        "best_score": 0.3271713914190968,
+        "refused_by": "score"
+      }
+    },
+    {
+      "id": "q10",
+      "question": "Кто режиссёр фильма «Интерстеллар»?",
+      "expected": [],
+      "must_contain": "",
+      "in_corpus": false,
+      "note": "кино, в корпусе нет ни одного упоминания",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "low",
+        "context_relevance": "low",
+        "answer_faithfulness": "high",
+        "overall_verdict": "refusal_ok",
+        "reason": "Ни один из предоставленных источников не содержит информации о режиссёре фильма «Интерстеллар»."
+      },
+      "response": {
+        "answer": "В базе нет данных по этому вопросу.",
+        "sources": [],
+        "best_score": 0.36897049731162074,
+        "refused_by": "score"
+      }
+    },
+    {
+      "id": "q11",
+      "question": "Какая столица Австралии?",
+      "expected": [],
+      "must_contain": "",
+      "in_corpus": false,
+      "note": "география, полностью вне корпуса",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "low",
+        "context_relevance": "low",
+        "answer_faithfulness": "refusal_ok",
+        "overall_verdict": "refusal_ok",
+        "reason": "Ни один из предоставленных источников не содержит информации о столице Австралии."
+      },
+      "response": {
+        "answer": "В базе нет данных по этому вопросу.",
+        "sources": [],
+        "best_score": 0.19405228026528443,
+        "refused_by": "score"
+      }
+    }
+  ],
+  "markup": {
+    "ok": 9,
+    "generation_error": 2
+  },
+  "judge": {
+    "ok": 7,
+    "refusal_ok": 4
+  },
+  "complete": true
+}

@@ -1,0 +1,305 @@
+{
+  "_rows": [
+    {
+      "id": "q1",
+      "question": "В какой срок должны устраняться критичные неисправности насосного оборудования?",
+      "expected": [
+        "REGL-GEN-01"
+      ],
+      "must_contain": "до 1 рабочего дня",
+      "in_corpus": true,
+      "note": "раздел 5.1 регламента ТО насосов",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ полностью соответствует информации из предоставленного контекста."
+      },
+      "response": {
+        "answer": "Источник: REGL-GEN-01, 5.1 \n\nсрок устранения критичных неисправностей — до 1 рабочего дня. doc_id: REGL-GEN-01, страница или раздел: 5.1",
+        "sources": [
+          "REGL-GEN-01",
+          "REGL-GEN-01",
+          "EXT-FNP-461"
+        ],
+        "best_score": 0.7853316699822122,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q2",
+      "question": "В каком журнале ведётся учёт текущего контроля насосов?",
+      "expected": [
+        "REGL-GEN-01"
+      ],
+      "must_contain": "РГЛ-ЖУТ-01",
+      "in_corpus": true,
+      "note": "раздел 6.1; номер журнала упоминается только в этом регламенте",
+      "markup": "over_refusal",
+      "judgment": {
+        "answer_relevance": "low",
+        "context_relevance": "low",
+        "answer_faithfulness": "refusal_ok",
+        "overall_verdict": "refusal_ok",
+        "reason": "Контекст не содержит информации о журнале учёта текущего контроля насосов."
+      },
+      "response": {
+        "answer": "В базе нет данных по этому вопросу.",
+        "sources": [
+          "REGL-GEN-01",
+          "EXT-GOST-32601",
+          "REGL-GEN-01"
+        ],
+        "best_score": 0.6591891386365917,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q3",
+      "question": "Как часто проводится проверка знаний у персонала на работах повышенной опасности?",
+      "expected": [
+        "REGL-GEN-02"
+      ],
+      "must_contain": "не реже одного раза в год",
+      "in_corpus": true,
+      "note": "пункт 2.1.3; в шапке того же документа есть «раза в три года» — это про пересмотр регламента, не путать",
+      "markup": "generation_error",
+      "judgment": {
+        "answer_relevance": "low",
+        "context_relevance": "medium",
+        "answer_faithfulness": "low",
+        "overall_verdict": "generation_problem",
+        "reason": "Ответ недостаточно конкретен и не дает прямого указания на периодичность проверок знаний у персонала на работах повышенной опасности."
+      },
+      "response": {
+        "answer": "Источник: EXT-FNP-461, стр. 31\n150. Периодическая проверка знаний должностных инструкций и настоящих ФНП у инженерно-технических работников, ответственных за осуществление производственного контроля при эксплуатации ПС, и ...\n\nВ базе нет данных по этому вопросу, которые бы точно указывали периодичность проверки знаний у персонала на работах повышенной опасности.",
+        "sources": [
+          "EXT-FNP-461",
+          "REGL-GEN-02",
+          "EXT-FNP-461"
+        ],
+        "best_score": 0.7174126632234259,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q4",
+      "question": "В какой срок нужно сообщить об инциденте на технологической установке?",
+      "expected": [
+        "REGL-GEN-03"
+      ],
+      "must_contain": "в течение 1 минуты",
+      "in_corpus": true,
+      "note": "раздел 3.1",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ полностью соответствует информации из предоставленного контекста и точно отвечает на вопрос пользователя."
+      },
+      "response": {
+        "answer": "Источник: REGL-GEN-03, 3.1 Сообщение об инциденте\n**Проверяемый факт:**  \nСообщение должно поступить в течение 1 минуты после обнаружения инцидэнта.  \n**Ответственный исполнитель:** Начальник смены производственного участкИсточник: REGL-GEN-03, 3.1 Сообщение об инциденте",
+        "sources": [
+          "REGL-GEN-03",
+          "REGL-GEN-03",
+          "REGL-GEN-03"
+        ],
+        "best_score": 0.6885425136632626,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q5",
+      "question": "За какое время комиссия должна оценить степень опасности инцидента?",
+      "expected": [
+        "REGL-GEN-03"
+      ],
+      "must_contain": "в течение первых 15 минут",
+      "in_corpus": true,
+      "note": "раздел 3.2",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ полностью соответствует информации из предоставленного контекста и непосредственно отвечает на вопрос пользователя."
+      },
+      "response": {
+        "answer": "Источник: REGL-GEN-03, 3.2 Оценка степени опасности\ndoc_id: REGL-GEN-03\n страница или раздел: 3.2 Оценка степени опасности\n\nКомиссия обязана провести оценку в течение первых 15 минут после поступления сигнала.",
+        "sources": [
+          "REGL-GEN-03",
+          "REGL-GEN-03",
+          "REGL-GEN-03"
+        ],
+        "best_score": 0.799287579183587,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q6",
+      "question": "Какая производительность у магистрального конвейера КМ-101?",
+      "expected": [
+        "CARD-КМ-101"
+      ],
+      "must_contain": "800 тонн/ч",
+      "in_corpus": true,
+      "note": "карточка оборудования, поле «Характеристики»",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ полностью соответствует информации, представленной в контексте."
+      },
+      "response": {
+        "answer": "[1] [2] Производительность магистрального конвейера КМ-101: 800 тонн/ч.",
+        "sources": [
+          "CARD-КМ-101",
+          "CARD-КМ-101",
+          "CARD-КТ-500.2"
+        ],
+        "best_score": 0.7778327689553082,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q7",
+      "question": "Что случилось с реле давления насоса НМ-205?",
+      "expected": [
+        "INC-2026-001"
+      ],
+      "must_contain": "плата реле",
+      "in_corpus": true,
+      "note": "насос отключился автоматически, заменили плату реле",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "high",
+        "context_relevance": "high",
+        "answer_faithfulness": "high",
+        "overall_verdict": "ok",
+        "reason": "Ответ полностью соответствует информации из предоставленного контекста."
+      },
+      "response": {
+        "answer": "Источник: INC-2026-001, Инцидент INC-2026-001 — НМ-205\n\nДата: 2026-09-15\nОборудование: НМ-205\nСерьёзность: средняя\n\nОписание: Неисправность реле давления насоса НМ-205, насос отключился автоматически.\n\nУстранение: Заменена неисправная плата реле, проведена калибровка насоса.\nУстранил: инженер",
+        "sources": [
+          "INC-2026-001",
+          "INC-2026-001",
+          "CARD-КТ-500.2"
+        ],
+        "best_score": 0.7521812090808797,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q8",
+      "question": "Какие типовые неисправности у гидравлического пресса П-7?",
+      "expected": [
+        "CARD-П-7"
+      ],
+      "must_contain": "Протечка маслосистемы",
+      "in_corpus": true,
+      "note": "поле «Типовые неисправности» карточки",
+      "markup": "over_refusal",
+      "judgment": {
+        "answer_relevance": "low",
+        "context_relevance": "low",
+        "answer_faithfulness": "refusal_ok",
+        "overall_verdict": "refusal_ok",
+        "reason": "Ни один из предоставленных источников не содержит информации о типовых неисправностях гидравлического пресса П-7."
+      },
+      "response": {
+        "answer": "В базе нет данных по этому вопросу.",
+        "sources": [
+          "INC-2026-005",
+          "CARD-П-7",
+          "INC-2026-002"
+        ],
+        "best_score": 0.7642321353562772,
+        "refused_by": null
+      }
+    },
+    {
+      "id": "q9",
+      "question": "Сколько минут варить спагетти аль денте?",
+      "expected": [],
+      "must_contain": "",
+      "in_corpus": false,
+      "note": "вопрос вне предметной области корпуса — кулинария. Технические «ловушки» вроде давления или зарплаты retriever всё равно цепляет по близким словам",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "low",
+        "context_relevance": "low",
+        "answer_faithfulness": "ok",
+        "overall_verdict": "refusal_ok",
+        "reason": "Контекст не содержит информации о времени варки спагетти аль денте."
+      },
+      "response": {
+        "answer": "В базе нет данных по этому вопросу.",
+        "sources": [],
+        "best_score": 0.37294660980042,
+        "refused_by": "score"
+      }
+    },
+    {
+      "id": "q10",
+      "question": "Кто режиссёр фильма «Интерстеллар»?",
+      "expected": [],
+      "must_contain": "",
+      "in_corpus": false,
+      "note": "кино, в корпусе нет ни одного упоминания",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "low",
+        "context_relevance": "low",
+        "answer_faithfulness": "high",
+        "overall_verdict": "refusal_ok",
+        "reason": "Контекст не имеет отношения к кинематографу и не предоставляет информации о режиссёрах фильмов."
+      },
+      "response": {
+        "answer": "В базе нет данных по этому вопросу.",
+        "sources": [],
+        "best_score": 0.36897049731162074,
+        "refused_by": "score"
+      }
+    },
+    {
+      "id": "q11",
+      "question": "Какая столица Австралии?",
+      "expected": [],
+      "must_contain": "",
+      "in_corpus": false,
+      "note": "география, полностью вне корпуса",
+      "markup": "ok",
+      "judgment": {
+        "answer_relevance": "low",
+        "context_relevance": "low",
+        "answer_faithfulness": "high",
+        "overall_verdict": "refusal_ok",
+        "reason": "Контекст не содержит информации о столице Австралии."
+      },
+      "response": {
+        "answer": "В базе нет данных по этому вопросу.",
+        "sources": [],
+        "best_score": 0.25968726783642404,
+        "refused_by": "score"
+      }
+    }
+  ],
+  "markup": {
+    "ok": 8,
+    "over_refusal": 2,
+    "generation_error": 1
+  },
+  "judge": {
+    "ok": 5,
+    "refusal_ok": 5,
+    "generation_problem": 1
+  },
+  "complete": true
+}
