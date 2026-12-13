@@ -6,7 +6,16 @@
 
 ## Быстрый старт
 
-Откройте PowerShell в корне распакованного проекта. Нужен 64-разрядный Python 3.11 для Windows. При первом запуске установите зависимости и загрузите [веса Qwen2.5 1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) размером 1,12 ГБ. Скрипт проверяет контрольную сумму. Если в каталоге уже есть подготовленная .venv с моделью, переходите к запуску.
+Для клонирования проекта из GitHub откройте PowerShell и выполните команды в папке, где ещё нет каталога promtech-final.
+
+~~~powershell
+git clone --branch final-project --single-branch https://github.com/intrini/ai-engineering-course.git promtech-final
+Set-Location promtech-final
+~~~
+
+Если проект скачан архивом, откройте PowerShell в распакованной папке с файлом requirements.txt. Подробности архитектуры и сценарии защиты описаны в [записке к проекту](module_08/REPORT.md).
+
+Нужен 64-разрядный Python 3.11 для Windows. При первом запуске установите зависимости и загрузите [веса Qwen2.5 1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) размером 1,12 ГБ. Скрипт проверяет контрольную сумму. Если в каталоге уже есть подготовленная .venv с моделью, переходите к запуску.
 
 ~~~powershell
 py -3.11 -m venv .venv
